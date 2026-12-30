@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-12-31",
   "brands": [
     {
       "id": "netflix",
@@ -7,7 +7,7 @@
       "cancelUrl": "https://www.netflix.com/cancelplan",
       "plans": {
         "PH": [
-          { "name": "Mobile", "price": 169, "cycle": "monthly" },
+          { "name": "Mobile", "price": 170, "cycle": "monthly" },
           { "name": "Basic", "price": 279, "cycle": "monthly" },
           { "name": "Standard", "price": 449, "cycle": "monthly" },
           { "name": "Premium", "price": 619, "cycle": "monthly" }
