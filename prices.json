@@ -1,0 +1,143 @@
+{
+  "updated": "2026-12-31",
+  "brands": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "cancelUrl": "https://www.netflix.com/cancelplan",
+      "plans": {
+        "PH": [
+          { "name": "Mobile", "price": 169, "cycle": "monthly" },
+          { "name": "Basic", "price": 279, "cycle": "monthly" },
+          { "name": "Standard", "price": 449, "cycle": "monthly" },
+          { "name": "Premium", "price": 619, "cycle": "monthly" }
+        ],
+        "US": [
+          { "name": "Standard with ads", "price": 8.99, "cycle": "monthly" },
+          { "name": "Standard", "price": 19.99, "cycle": "monthly" },
+          { "name": "Premium", "price": 26.99, "cycle": "monthly" }
+        ]
+      }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "cancelUrl": "https://www.spotify.com/account",
+      "plans": {
+        "PH": [
+          { "name": "Individual", "price": 169, "cycle": "monthly" },
+          { "name": "Student", "price": 85, "cycle": "monthly" },
+          { "name": "Duo", "price": 229, "cycle": "monthly" },
+          { "name": "Family", "price": 279, "cycle": "monthly" }
+        ],
+        "US": [
+          { "name": "Individual", "price": 12.99, "cycle": "monthly" },
+          { "name": "Student", "price": 6.99, "cycle": "monthly" },
+          { "name": "Duo", "price": 18.99, "cycle": "monthly" },
+          { "name": "Family", "price": 21.99, "cycle": "monthly" }
+        ]
+      }
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Premium",
+      "cancelUrl": "https://www.youtube.com/paid_memberships",
+      "plans": {
+        "PH": [
+          { "name": "Lite", "price": 109, "cycle": "monthly" },
+          { "name": "Student", "price": 115, "cycle": "monthly" },
+          { "name": "Individual", "price": 189, "cycle": "monthly" },
+          { "name": "Family", "price": 379, "cycle": "monthly" }
+        ],
+        "US": [
+          { "name": "Lite", "price": 8.99, "cycle": "monthly" },
+          { "name": "Student", "price": 8.99, "cycle": "monthly" },
+          { "name": "Individual", "price": 15.99, "cycle": "monthly" },
+          { "name": "Family", "price": 26.99, "cycle": "monthly" }
+        ]
+      }
+    },
+    {
+      "id": "disney",
+      "name": "Disney+",
+      "cancelUrl": "https://www.disneyplus.com/account",
+      "plans": {
+        "PH": [
+          { "name": "Standard", "price": 289, "cycle": "monthly" },
+          { "name": "Premium", "price": 599, "cycle": "monthly" },
+          { "name": "Standard Yearly", "price": 2290, "cycle": "yearly" },
+          { "name": "Premium Yearly", "price": 4850, "cycle": "yearly" }
+        ],
+        "US": [
+          { "name": "With Ads", "price": 12.49, "cycle": "monthly" },
+          { "name": "Premium", "price": 21.49, "cycle": "monthly" },
+          { "name": "Premium Yearly", "price": 214.99, "cycle": "yearly" }
+        ]
+      }
+    },
+    {
+      "id": "icloud",
+      "name": "iCloud+",
+      "cancelUrl": "https://support.apple.com/en-ph/108047",
+      "plans": {
+        "PH": [
+          { "name": "50 GB", "price": 59, "cycle": "monthly" },
+          { "name": "200 GB", "price": 199, "cycle": "monthly" },
+          { "name": "2 TB", "price": 699, "cycle": "monthly" }
+        ],
+        "US": [
+          { "name": "50 GB", "price": 0.99, "cycle": "monthly" },
+          { "name": "200 GB", "price": 2.99, "cycle": "monthly" },
+          { "name": "2 TB", "price": 9.99, "cycle": "monthly" }
+        ]
+      }
+    },
+    {
+      "id": "googleone",
+      "name": "Google One",
+      "cancelUrl": "https://one.google.com/settings",
+      "plans": {
+        "PH": [
+          { "name": "100 GB", "price": 119, "cycle": "monthly" },
+          { "name": "200 GB", "price": 179, "cycle": "monthly" },
+          { "name": "2 TB", "price": 599, "cycle": "monthly" }
+        ],
+        "US": [
+          { "name": "100 GB", "price": 1.99, "cycle": "monthly" },
+          { "name": "AI Plus 2 TB", "price": 9.99, "cycle": "monthly" },
+          { "name": "AI Pro 5 TB", "price": 19.99, "cycle": "monthly" }
+        ]
+      }
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "cancelUrl": "https://www.canva.com/settings",
+      "plans": {
+        "PH": [
+          { "name": "Pro", "price": 300, "cycle": "monthly" },
+          { "name": "Pro Yearly", "price": 2500, "cycle": "yearly" }
+        ],
+        "US": [
+          { "name": "Pro", "price": 18, "cycle": "monthly" },
+          { "name": "Pro Yearly", "price": 144, "cycle": "yearly" }
+        ]
+      }
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "cancelUrl": "https://chatgpt.com/#settings",
+      "plans": {
+        "PH": [
+          { "name": "Go", "price": 300, "cycle": "monthly" },
+          { "name": "Plus", "price": 999, "cycle": "monthly" }
+        ],
+        "US": [
+          { "name": "Go", "price": 8, "cycle": "monthly" },
+          { "name": "Plus", "price": 20, "cycle": "monthly" }
+        ]
+      }
+    }
+  ]
+}
